@@ -1,0 +1,9 @@
+# Notion's own English strings: fetched locally with `node tools/fetch-en.js`, never published
+work/en.json
+work/in/
+work/*.txt
+
+# local runtime files
+launcher.log
+.cache.json
+.launcher.pid

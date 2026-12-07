@@ -1,0 +1,11 @@
+{
+"skipToContent.skipToContent": "Перейти к содержимому",
+"aiCheckout.notetakerIllustration.alt": "Notetaker",
+"newBlock.transcription.title.notetaker": "Notetaker",
+"newBlock.transcription.title.aiNotetaker": "Notetaker с ИИ",
+"newBlock.horizontalBarChart.title": "Горизонтальная столбчатая диаграмма",
+"newBlock.verticalBarChart.title": "Вертикальная столбчатая диаграмма",
+"newBlock.lineChart.title": "Линейная диаграмма",
+"database.mobileBoardAggregationMenu.title": "Агрегация",
+"database.propertyAggregationMenu.tableAggregationTooltip": "Агрегация таблицы"
+}
